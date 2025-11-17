@@ -15,7 +15,7 @@ Room J
 [スライド](JJUG_CCC_2025_fall.pptx)  
 
 ### 設計書
-[模擬設計書](模擬設計書.xlsx)  
+[模擬設計書](practice_spec_document.xlsx)  
 
 ### ソースコード
 
